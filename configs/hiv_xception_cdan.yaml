@@ -1,0 +1,14 @@
+seed: 20260417
+target_domain: HIV
+source_domains: [COVID, HBV, HCV, ZIKA]
+model:
+  backbone: xception
+  num_classes: 2
+  pretrained: true
+method:
+  name: cdan
+  trade_off: 1.0
+trainer:
+  batch_size: 8
+  max_epochs: 20
+  lr: 0.0001

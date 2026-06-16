@@ -1,0 +1,4 @@
+Metric,Xception_SPyDERMAN,MobileNetV3_Large_CLADA,Reduction_pct
+Params_M,20.86,4.21,-79.8
+Size_MB,83.3,16.9,-79.7
+Latency_ms_CPU,31.2,10.1,-67.6

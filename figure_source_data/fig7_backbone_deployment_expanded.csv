@@ -1,0 +1,12 @@
+backbone,display_name,family,params_m,checkpoint_size_mb,latency_ms,latency_std_ms,source_table
+mobilevit_xs,MobileViT-XS,hybrid/ViT,1.933618,7.526962280273437,20.82182499798364,1.0192539296086387,F:\Code\Pycharm\SPyDERMAN\experiments\reports\q2_modern_backbones\final_package\tables\deployment_profile_modern_backbones.csv
+mobilenet_v3_large,MobileNetV3-L,current baseline,2.97,11.54,10.11,0.53,F:\Code\Pycharm\SPyDERMAN\Origin\data\raw\analysis_outputs\fig7_deployment_current.csv
+efficientformerv2_s0,EffFormerV2-S0,lightweight,3.24661,12.7736234664917,19.333340003504418,2.8019115704865296,F:\Code\Pycharm\SPyDERMAN\experiments\reports\q2_modern_lightweight_backbones\latest_summary\tables\deployment_profile_lightweight_backbones.csv
+fastvit_t8,FastViT-T8,lightweight,3.25877,12.714526176452637,20.209179999073967,0.88459805244008,F:\Code\Pycharm\SPyDERMAN\experiments\reports\q2_modern_lightweight_backbones\latest_summary\tables\deployment_profile_lightweight_backbones.csv
+efficientnet_b0,EffNet-B0,modern CNN,4.01011,15.580522537231444,16.82828000120935,0.9876825809685515,F:\Code\Pycharm\SPyDERMAN\experiments\reports\q2_modern_backbones\final_package\tables\deployment_profile_modern_backbones.csv
+repvit_m1,RepViT-M1,lightweight,4.714482,18.414156913757324,23.887685002409853,1.1641351787924055,F:\Code\Pycharm\SPyDERMAN\experiments\reports\q2_modern_lightweight_backbones\latest_summary\tables\deployment_profile_lightweight_backbones.csv
+mobilevit_s,MobileViT-S,hybrid/ViT,4.938914,19.006820678710938,27.35909999973956,1.674307116808466,F:\Code\Pycharm\SPyDERMAN\experiments\reports\q2_modern_backbones\final_package\tables\deployment_profile_modern_backbones.csv
+mobilenetv4_conv_medium,MobileNetV4-M,lightweight,8.437074,32.61119747161865,20.010670002375264,1.4902962305280825,F:\Code\Pycharm\SPyDERMAN\experiments\reports\q2_modern_lightweight_backbones\latest_summary\tables\deployment_profile_lightweight_backbones.csv
+efficientnetv2_s,EffNetV2-S,modern CNN,20.18005,77.83633232116699,42.21120500078541,1.345238207790511,F:\Code\Pycharm\SPyDERMAN\experiments\reports\q2_modern_backbones\final_package\tables\deployment_profile_modern_backbones.csv
+xception,Xception,legacy baseline,20.81,79.68,32.16,3.29,F:\Code\Pycharm\SPyDERMAN\Origin\data\raw\analysis_outputs\fig7_deployment_current.csv
+convnext_tiny,ConvNeXt-T,modern CNN,27.821666,106.19987297058104,28.982035000808537,0.8692616528686534,F:\Code\Pycharm\SPyDERMAN\experiments\reports\q2_modern_backbones\final_package\tables\deployment_profile_modern_backbones.csv

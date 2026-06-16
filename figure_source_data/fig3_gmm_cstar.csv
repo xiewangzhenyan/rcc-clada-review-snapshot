@@ -1,0 +1,6 @@
+Target,c_star,acceptance,pi1,mu1,sigma1,pi2,mu2,sigma2
+COVID,0.408,0.995,,,,,,
+HBV,0.775,0.954,,,,,,
+HCV,0.407,1.000,,,,,,
+HIV,0.129,1.000,,,,,,
+ZIKA,0.496,0.833,,,,,,

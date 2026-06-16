@@ -1,0 +1,17 @@
+{
+  "raw_rows": 17804,
+  "filtered_rows": 17800,
+  "removed_patient_rows": 4,
+  "removed_overlap_hashes": [
+    "9375591384275c5f8376c5265921568d4e6a91faa8b6def2525d7ed33fe6f282",
+    "9572633c2acfcb7e7f1a2121c87c58bcbb5552ab37ba7d2545b28842d1180e0b",
+    "c3dc2b727e800c540ccb40211b3d68b1674e08135a0ba1f5c19466bad9fda1f6",
+    "fad5bc64bbea5be2ef688fb289b3135b61e73ebb30caa5f1042cfcea360228ef"
+  ],
+  "removed_sample_ids": [
+    "PATIENT_TEST/HBV/Positive_Tile/HBV_14_1_.jpg",
+    "PATIENT_TEST/HCV/Positive_Tile/HCV_14_1_.jpg",
+    "PATIENT_TEST/HIV/Negative_Tile/HIV_12_1_.jpg",
+    "PATIENT_TEST/HIV/Positive_Tile/HIV_9_1_.jpg"
+  ]
+}

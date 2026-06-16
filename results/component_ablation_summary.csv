@@ -1,0 +1,6 @@
+setting,rule,bacc,sensitivity,specificity,coverage,acceptance
+CDAN,fixed_p_0p5,0.881,0.815,0.947,,
+CDAN_plus_GMM,t_star,0.897,0.869,0.925,,
+CLADA,fixed_p_0p5,0.925,0.881,0.968,,
+CLADA_plus_GMM,t_star,0.918,0.889,0.948,,
+CLADA_plus_conformal,alpha_0p05_accepted_set,0.946,,,0.945,0.933

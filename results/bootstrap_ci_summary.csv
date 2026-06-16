@@ -1,0 +1,6 @@
+effect,estimate,ci_low,ci_high,unit,resampling
+clada_minus_cdan_bacc,4.4,1.4,7.4,percentage_points,paired_target_seed_20000
+ece_relative_reduction,27.5,-2.2,48.6,percent,paired_target_seed_20000
+brier_relative_reduction,24.2,-1.1,41.3,percent,paired_target_seed_20000
+aurc_relative_reduction,44.7,-2.5,64.4,percent,paired_target_seed_20000
+hiv_sensitivity_clada_tstar_vs_cdan_0p5,27.1,6.3,43.8,percentage_points,hiv_seed_20000

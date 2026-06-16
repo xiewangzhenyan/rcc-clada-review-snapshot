@@ -1,0 +1,17 @@
+seed: 20260417
+target_domain: ZIKA
+source_domains: [COVID, HBV, HCV, HIV]
+model:
+  backbone: mobilenet_v3_large
+  num_classes: 2
+  pretrained: true
+method:
+  name: dann
+  trade_off: 1.0
+  hidden_dim: 1024
+  dropout_p: 0.5
+  max_iter: 10000
+trainer:
+  batch_size: 8
+  max_epochs: 20
+  lr: 0.0001

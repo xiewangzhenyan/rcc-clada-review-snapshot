@@ -1,0 +1,5 @@
+Layer,BACC
+Paper-reported (tile),1.000
+Official rerun (source val),0.955
+Strict CDAN reimpl (patient-ext),0.800
+CLADA ours (patient-ext),0.873

@@ -1,0 +1,18 @@
+seed: 20260417
+target_domain: HIV
+source_domains: [COVID, HBV, HCV, ZIKA]
+model:
+  backbone: mobilenet_v3_large
+  num_classes: 2
+  pretrained: true
+method:
+  name: clada
+  trade_off: 1.0
+  hidden_dim: 1024
+  max_iter: 10000
+  calibration_strategy: energy_bimodal
+  temperature_scaling: true
+trainer:
+  batch_size: 8
+  max_epochs: 20
+  lr: 0.0001
